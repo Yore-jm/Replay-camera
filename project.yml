@@ -1,1 +1,28 @@
 
+name: ReplayCamera
+
+options:
+  bundleIdPrefix: com.yorejm
+  deploymentTarget:
+    iOS: "16.0"
+
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    TARGETED_DEVICE_FAMILY: "1"
+    GENERATE_INFOPLIST_FILE: YES
+
+targets:
+  ReplayCamera:
+    type: application
+    platform: iOS
+    sources:
+      - path: ReplayCamera
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.yorejm.ReplayCamera
+        PRODUCT_NAME: ReplayCamera
+        INFOPLIST_KEY_NSCameraUsageDescription: "ReplayCamera 需要使用摄像头录制比赛视频。"
+        INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription: "ReplayCamera 需要将精彩视频保存到照片图库。"
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+
